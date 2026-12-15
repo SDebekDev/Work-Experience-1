@@ -29,6 +29,22 @@ html {
   }
 }
 
+@font-face {
+  font-display: swap;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 400;
+  src: url(../fonts/inter-400.woff2) format("woff2");
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  src: url(../fonts/inter-700.woff2) format("woff2");
+}
+
 body {
   margin: 0;
   font-family:
@@ -432,7 +448,7 @@ img {
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -820,10 +836,6 @@ img {
 
   .site-header--home .container {
     justify-content: center;
-  }
-
-  .playbook-grid {
-    grid-template-columns: 1fr;
   }
 
   .feature-row {
